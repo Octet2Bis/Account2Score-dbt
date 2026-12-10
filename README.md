@@ -1,4 +1,4 @@
-# sql-account-scoring
+# Account2Score-dbt
 
 Every Monday, the short list of companies an outbound team should contact: the ones that fit the target, have a recent reason to be contacted, and can be contacted now, each with the person to write to. Built in SQL with dbt on DuckDB.
 
