@@ -32,7 +32,13 @@ signals as (
     select
         domain,
         sum(points) as signal_points,
-        string_agg(replace(signal_type, '_', ' ') || ' ' || age_days || ' days ago', ', ' order by age_days)
+        string_agg(
+            case signal_type
+                when 'new_gtm_leader' then 'new go-to-market leader'
+                when 'tech_change' then 'tool change'
+                else replace(signal_type, '_', ' ')
+            end || ' ' || age_days || ' days ago',
+            ', ' order by age_days)
             filter (where points > 0) as signal_reasons,
         min(age_days) filter (where signal_type = 'layoffs') as days_since_layoffs,
         min(age_days) filter (where signal_type = 'acquisition') as days_since_acquisition
