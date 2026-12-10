@@ -37,7 +37,7 @@ signals as (
                 when 'new_gtm_leader' then 'new go-to-market leader'
                 when 'tech_change' then 'tool change'
                 else replace(signal_type, '_', ' ')
-            end || ' ' || age_days || ' days ago',
+            end || ' ' || {{ ago('age_days') }},
             ', ' order by age_days)
             filter (where points > 0) as signal_reasons,
         min(age_days) filter (where signal_type = 'layoffs') as days_since_layoffs,

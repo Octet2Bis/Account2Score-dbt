@@ -15,7 +15,10 @@ checks as (
     select
         a.*,
         coalesce(r.has_remote_role_in_europe, false) as has_remote_role_in_europe,
-        case when not a.in_europe then 'outside Europe' end as b_country,
+        case
+            when a.country_code is null then 'country unknown'
+            when not a.in_europe then 'outside Europe'
+        end as b_country,
         case
             when a.employees < {{ var("min_employees") }} then 'too small'
             when a.employees > {{ var("max_employees") }} then 'too large'

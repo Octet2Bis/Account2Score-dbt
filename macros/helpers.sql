@@ -13,6 +13,15 @@
     cast('{{ var("as_of") }}' as date)
 {%- endmacro %}
 
+{# "today", "1 day ago", "12 days ago". #}
+{% macro ago(days) -%}
+    case
+        when {{ days }} = 0 then 'today'
+        when {{ days }} = 1 then '1 day ago'
+        else {{ days }} || ' days ago'
+    end
+{%- endmacro %}
+
 {% macro days_before_as_of(col) -%}
     date_diff('day', {{ col }}, {{ as_of() }})
 {%- endmacro %}
