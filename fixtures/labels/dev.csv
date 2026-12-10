@@ -1,0 +1,43 @@
+domain,label,note
+brindle.example,contact,"Raised a round 9 days ago, remote, decision maker reachable."
+corvane.example,contact,New VP Marketing 12 days ago.
+hollispay.example,contact,"Hybrid office, but an open remote RevOps role in Europe posted 6 days ago."
+quillbase.example,contact,"Two open growth roles, both recent."
+tamsinhealth.example,contact,Moved CRM 15 days ago and hiring a CRM lead.
+orrinlearning.example,contact,"Funding 18 days ago, last touch 40 days ago with no answer."
+velmora.example,contact,"New Head of Growth, written as three raw rows by different tools."
+ledgerly.example,contact,Small but in range; open GTM engineer role.
+pellam.example,contact,"Size unknown, still in profile; funding 3 days ago."
+stratadocs.example,contact,"Open Sales Ops role, last touch 20 days ago (past the cool-down)."
+fenwickcloud.example,later,"In profile, nothing new in months."
+arlosystems.example,later,Funding is 140 days old: too old to be a reason now.
+kestrel.example,later,"Good reason, but contacted 5 days ago: let the cool-down run."
+moorfield.example,later,Replied positively 8 days ago: the conversation is already going.
+nimbuslane.example,later,"Funding 7 days ago, but the only contact bounced."
+graylock.example,later,Funding 12 days ago but layoffs 20 days ago: wait.
+opaline.example,later,"Growth role closed 3 days ago, nothing else."
+rowantickets.example,later,"Open role is in finance, not a target function."
+sablecommerce.example,later,Growth role open for 120 days: stale.
+tesseralabs.example,later,"Only contact is a developer, no one in a target function."
+wendellpay.example,later,Acquired 15 days ago: plans frozen for now.
+harborfreight.example,exclude,"Not a target industry, office-based."
+calderrobotics.example,exclude,Outside Europe.
+elmstreet.example,exclude,"Agency, not a target industry."
+bramblecore.example,exclude,"Too large, and hybrid."
+ivorydesk.example,exclude,Too small (6 people).
+juniperbooks.example,exclude,Already a customer.
+larkspur.example,exclude,Declined 60 days ago.
+marlowtech.example,exclude,The only contact asked to be removed.
+northgate.example,exclude,"Retail chain, office-based."
+quarry.example,exclude,"Consulting firm, hybrid."
+riverton.example,exclude,"Bank, too large, office-based."
+sorrelfoods.example,exclude,"Food producer, office-based."
+umberstudio.example,exclude,"Office-based, and the open role is on site."
+vantor.example,exclude,Outside Europe; its remote role is in North America.
+wrenfield.example,contact,Exactly at the size limit; new CMO.
+yarrowpay.example,contact,Exactly at the lower size limit; funding 11 days ago.
+zephyrops.example,contact,"Work mode unknown, but an open remote GTM role in Europe."
+astergrid.example,later,Contacted 13 days ago: still inside the 14-day cool-down.
+birchway.example,contact,"Declined 200 days ago (past the 180 days), new Head of Growth since."
+cobaltrail.example,contact,"First contact opted out, a second one is reachable."
+dunmore.example,later,"Tech change 70 days ago, nothing since."

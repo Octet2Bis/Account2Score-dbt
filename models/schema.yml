@@ -1,0 +1,63 @@
+version: 2
+
+models:
+  - name: stg_accounts
+    description: One row per company domain, the most complete raw row winning field by field.
+    columns:
+      - name: domain
+        data_tests: [unique, not_null]
+      - name: lifecycle
+        data_tests:
+          - accepted_values:
+              arguments: {values: [new, contacted, customer, disqualified]}
+  - name: stg_contacts
+    columns:
+      - name: email
+        data_tests: [unique, not_null]
+      - name: email_status
+        data_tests:
+          - accepted_values:
+              arguments: {values: [ok, bounced, opted_out]}
+  - name: stg_touches
+    columns:
+      - name: domain
+        description: Every touch must belong to a known contact.
+        data_tests: [not_null]
+      - name: outcome
+        data_tests:
+          - accepted_values:
+              arguments: {values: [none, reply_positive, reply_negative, opt_out, bounce]}
+  - name: stg_signals
+    columns:
+      - name: signal_type
+        data_tests:
+          - accepted_values:
+              arguments: {values: [funding, new_gtm_leader, tech_change, layoffs, acquisition]}
+
+  - name: account_scores
+    description: One row per company with a status, a reason, a score and a weekly rank.
+    columns:
+      - name: domain
+        data_tests:
+          - unique
+          - not_null
+          - relationships:
+              arguments: {to: ref('stg_accounts'), field: domain}
+      - name: status
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments: {values: [contact_this_week, later, excluded]}
+      - name: reason
+        data_tests: [not_null]
+  - name: weekly_list
+    columns:
+      - name: weekly_rank
+        data_tests: [unique, not_null]
+      - name: best_contact_email
+        description: Every account in the list has someone to write to.
+        data_tests: [not_null]
+  - name: crm_export
+    columns:
+      - name: domain
+        data_tests: [unique, not_null]

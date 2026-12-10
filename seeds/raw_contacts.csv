@@ -1,0 +1,44 @@
+contact_id,dataset,website,full_name,title,email,email_status
+d01-c1,dev,brindle.example,Alex Martin,Head of Growth,alex.martin@brindle.example,ok
+d02-c1,dev,corvane.example,Jonas Weber,VP Marketing,jonas.weber@corvane.example,ok
+d03-c1,dev,hollispay.example,Alex Martin,Head of Growth,alex.martin@hollispay.example,ok
+d04-c1,dev,quillbase.example,Alex Martin,Head of Growth,alex.martin@quillbase.example,ok
+d05-c1,dev,tamsinhealth.example,Priya Shah,Head of CRM,priya.shah@tamsinhealth.example,ok
+d06-c1,dev,orrinlearning.example,Alex Martin,Head of Growth,alex.martin@orrinlearning.example,ok
+d07-c1,dev,velmora.example,Giulia Romano,Head of Growth,giulia.romano@velmora.example,ok
+d08-c1,dev,ledgerly.example,Alex Martin,Head of Growth,alex.martin@ledgerly.example,ok
+d09-c1,dev,pellam.example,Alex Martin,Head of Growth,alex.martin@pellam.example,ok
+d10-c1,dev,stratadocs.example,Erik Lund,Head of Sales,erik.lund@stratadocs.example,ok
+d11-c1,dev,fenwickcloud.example,Alex Martin,Head of Growth,alex.martin@fenwickcloud.example,ok
+d12-c1,dev,arlosystems.example,Alex Martin,Head of Growth,alex.martin@arlosystems.example,ok
+d13-c1,dev,kestrel.example,Alex Martin,Head of Growth,alex.martin@kestrel.example,ok
+d14-c1,dev,moorfield.example,Alex Martin,Head of Growth,alex.martin@moorfield.example,ok
+d15-c1,dev,nimbuslane.example,Lucia Ortega,Growth Lead,lucia.ortega@nimbuslane.example,bounced
+d16-c1,dev,graylock.example,Alex Martin,Head of Growth,alex.martin@graylock.example,ok
+d17-c1,dev,opaline.example,Alex Martin,Head of Growth,alex.martin@opaline.example,ok
+d18-c1,dev,rowantickets.example,Alex Martin,Head of Growth,alex.martin@rowantickets.example,ok
+d19-c1,dev,sablecommerce.example,Alex Martin,Head of Growth,alex.martin@sablecommerce.example,ok
+d20-c1,dev,tesseralabs.example,Mikko Laine,Senior Backend Developer,mikko.laine@tesseralabs.example,ok
+d21-c1,dev,wendellpay.example,Alex Martin,Head of Growth,alex.martin@wendellpay.example,ok
+d22-c1,dev,harborfreight.example,Alex Martin,Head of Growth,alex.martin@harborfreight.example,ok
+d23-c1,dev,calderrobotics.example,Alex Martin,Head of Growth,alex.martin@calderrobotics.example,ok
+d24-c1,dev,elmstreet.example,Alex Martin,Head of Growth,alex.martin@elmstreet.example,ok
+d25-c1,dev,bramblecore.example,Alex Martin,Head of Growth,alex.martin@bramblecore.example,ok
+d26-c1,dev,ivorydesk.example,Alex Martin,Head of Growth,alex.martin@ivorydesk.example,ok
+d27-c1,dev,juniperbooks.example,Alex Martin,Head of Growth,alex.martin@juniperbooks.example,ok
+d28-c1,dev,larkspur.example,Alex Martin,Head of Growth,alex.martin@larkspur.example,ok
+d29-c1,dev,marlowtech.example,Sophie Claes,Head of Growth,sophie.claes@marlowtech.example,opted_out
+d30-c1,dev,northgate.example,Alex Martin,Head of Growth,alex.martin@northgate.example,ok
+d31-c1,dev,quarry.example,Alex Martin,Head of Growth,alex.martin@quarry.example,ok
+d32-c1,dev,riverton.example,Alex Martin,Head of Growth,alex.martin@riverton.example,ok
+d33-c1,dev,sorrelfoods.example,Alex Martin,Head of Growth,alex.martin@sorrelfoods.example,ok
+d34-c1,dev,umberstudio.example,Alex Martin,Head of Growth,alex.martin@umberstudio.example,ok
+d35-c1,dev,vantor.example,Alex Martin,Head of Growth,alex.martin@vantor.example,ok
+d36-c1,dev,wrenfield.example,Claire Dubois,CMO,claire.dubois@wrenfield.example,ok
+d37-c1,dev,yarrowpay.example,Lena Fischer,Co-founder & CEO,lena.fischer@yarrowpay.example,ok
+d38-c1,dev,zephyrops.example,Alex Martin,Head of Growth,alex.martin@zephyrops.example,ok
+d39-c1,dev,astergrid.example,Alex Martin,Head of Growth,alex.martin@astergrid.example,ok
+d40-c1,dev,birchway.example,Tom Hughes,Head of Growth,tom.hughes@birchway.example,ok
+d41-c1,dev,cobaltrail.example,Hugo Bernard,Head of Marketing,hugo.bernard@cobaltrail.example,opted_out
+d41-c2,dev,cobaltrail.example,Ines Moreau,Growth Lead,ines.moreau@cobaltrail.example,ok
+d42-c1,dev,dunmore.example,Alex Martin,Head of Growth,alex.martin@dunmore.example,ok

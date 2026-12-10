@@ -1,0 +1,15 @@
+post_id,dataset,website,title,work_mode,country,posted_on,closed_on
+d03-p1,dev,https://hollispay.example/careers,RevOps Manager,remote,NL,2027-01-05,
+d04-p1,dev,https://quillbase.example/careers,Growth Marketer,remote,ES,2027-01-01,
+d04-p2,dev,https://quillbase.example/careers,Marketing Automation Specialist,remote,ES,2027-01-07,
+d05-p1,dev,https://tamsinhealth.example/careers,CRM Lead,remote,GB,2026-12-22,
+d08-p1,dev,https://ledgerly.example/careers,GTM Engineer,remote,BE,2026-12-30,
+d10-p1,dev,https://stratadocs.example/careers,Sales Operations Analyst,remote,SE,2027-01-03,
+d17-p1,dev,https://opaline.example/careers,Growth Manager,remote,FR,2026-11-22,2027-01-08
+d18-p1,dev,https://rowantickets.example/careers,Financial Controller,remote,AT,2027-01-05,
+d19-p1,dev,https://sablecommerce.example/careers,Growth Marketing Manager,remote,PL,2026-09-13,
+d24-p1,dev,https://elmstreet.example/careers,Growth Consultant,remote,GB,2027-01-06,
+d31-p1,dev,https://quarry.example/careers,Marketing Automation Consultant,hybrid,FR,2027-01-08,
+d34-p1,dev,https://umberstudio.example/careers,Growth Manager,onsite,IT,2027-01-04,
+d35-p1,dev,https://vantor.example/careers,RevOps Lead,remote,CA,2027-01-06,
+d38-p1,dev,https://zephyrops.example/careers,Revenue Operations Specialist,remote,NO,2027-01-02,

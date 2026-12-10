@@ -1,0 +1,45 @@
+account_id,dataset,name,website,country,employees,industry,remote_policy,lifecycle
+d01,dev,Brindle Analytics,brindle.example,FR,85,saas,full_remote,new
+d02,dev,Corvane,corvane.example,DE,140,fintech,remote_first,new
+d03,dev,Hollis Pay,hollispay.example,NL,60,fintech,hybrid,new
+d04,dev,Quillbase,quillbase.example,ES,35,saas,full_remote,new
+d05,dev,Tamsin Health,tamsinhealth.example,GB,220,healthtech,remote_first,new
+d06,dev,Orrin Learning,orrinlearning.example,IE,48,edtech,full_remote,new
+d07,dev,Velmora,velmora.example,IT,310,ecommerce,remote_first,new
+d07-dup1,dev,VELMORA,WWW.VELMORA.EXAMPLE,Italy,,,unknown,new
+d07-dup2,dev,VELMORA,https://velmora.example/,it,300,,unknown,new
+d08,dev,Ledgerly,ledgerly.example,BE,18,fintech,full_remote,new
+d09,dev,Pellam Market,pellam.example,PT,,marketplace,full_remote,new
+d10,dev,Strata Docs,stratadocs.example,SE,95,saas,remote_first,new
+d11,dev,Fenwick Cloud,fenwickcloud.example,FR,120,saas,full_remote,new
+d12,dev,Arlo Systems,arlosystems.example,DE,75,saas,remote_first,new
+d13,dev,Kestrel Finance,kestrel.example,NL,200,fintech,full_remote,new
+d14,dev,Moorfield,moorfield.example,GB,64,saas,remote_first,new
+d15,dev,Nimbus Lane,nimbuslane.example,ES,40,ecommerce,full_remote,new
+d16,dev,Graylock Data,graylock.example,DK,150,saas,remote_first,new
+d17,dev,Opaline,opaline.example,FR,55,saas,full_remote,new
+d18,dev,Rowan Tickets,rowantickets.example,AT,90,marketplace,remote_first,new
+d19,dev,Sable Commerce,sablecommerce.example,PL,210,ecommerce,remote_first,new
+d20,dev,Tessera Labs,tesseralabs.example,FI,33,saas,full_remote,new
+d21,dev,Wendell Pay,wendellpay.example,CH,400,fintech,remote_first,new
+d22,dev,Harbor Freight Lines,harborfreight.example,FR,900,logistics,office,new
+d23,dev,Calder Robotics,calderrobotics.example,US,120,saas,full_remote,new
+d24,dev,Elm Street Agency,elmstreet.example,GB,25,agency,full_remote,new
+d25,dev,Bramblecore,bramblecore.example,DE,3000,saas,hybrid,new
+d26,dev,Ivory Desk,ivorydesk.example,FR,6,saas,full_remote,new
+d27,dev,Juniper Books,juniperbooks.example,IE,70,saas,remote_first,customer
+d28,dev,Larkspur,larkspur.example,NL,45,saas,full_remote,new
+d29,dev,Marlow Tech,marlowtech.example,BE,80,saas,remote_first,new
+d30,dev,Northgate Retail,northgate.example,GB,600,retail,office,new
+d31,dev,Quarry Consulting,quarry.example,FR,140,consulting,hybrid,new
+d32,dev,Riverton Bank,riverton.example,DE,5000,fintech,office,disqualified
+d33,dev,Sorrel Foods,sorrelfoods.example,ES,60,food,office,new
+d34,dev,Umber Studio,umberstudio.example,IT,40,saas,office,new
+d35,dev,Vantor,vantor.example,CA,50,fintech,full_remote,new
+d36,dev,Wrenfield,wrenfield.example,FR,1000,saas,remote_first,new
+d37,dev,Yarrow Pay,yarrowpay.example,DE,10,fintech,full_remote,new
+d38,dev,Zephyr Ops,zephyrops.example,NO,70,saas,unknown,new
+d39,dev,Aster Grid,astergrid.example,FR,65,saas,full_remote,new
+d40,dev,Birchway,birchway.example,GB,90,edtech,remote_first,new
+d41,dev,Cobalt Rail,cobaltrail.example,FR,130,saas,remote_first,new
+d42,dev,Dunmore,dunmore.example,IE,50,saas,full_remote,new

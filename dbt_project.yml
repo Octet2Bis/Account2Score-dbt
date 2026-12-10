@@ -1,0 +1,69 @@
+name: account_scoring
+version: "0.1.0"
+config-version: 2
+profile: account_scoring
+
+model-paths: ["models"]
+seed-paths: ["seeds"]
+test-paths: ["tests"]
+macro-paths: ["macros"]
+target-path: target
+clean-targets: ["target", "dbt_packages"]
+
+models:
+  account_scoring:
+    staging:
+      +materialized: view
+    intermediate:
+      +materialized: view
+    marts:
+      +materialized: table
+
+seeds:
+  account_scoring:
+    +column_types:
+      employees: integer
+    raw_signals:
+      +column_types: {signal_date: date}
+    raw_job_posts:
+      +column_types: {posted_on: date, closed_on: date}
+    raw_touches:
+      +column_types: {touched_on: date}
+
+vars:
+  # Which fixture set to score: dev, holdout, ...
+  dataset: dev
+  # Scoring date. Fixed so that a run on the same data gives the same list.
+  as_of: "2027-01-11"
+
+  # Profile gate (default configuration, change it to your own target).
+  min_employees: 10
+  max_employees: 1000
+  target_industries: [saas, fintech, marketplace, ecommerce, healthtech, edtech]
+  remote_policies: [full_remote, remote_first]
+  # Functions whose open roles and contacts count (regular expression, lower case).
+  target_functions: "growth|gtm|go-to-market|revops|revenue op|sales op|marketing op|marketing automation|crm|lifecycle|demand gen"
+  # Seniority that makes a contact someone who can decide.
+  decision_titles: "head|lead|director|vp|vice president|chief|cmo|cro|founder|ceo|manager"
+  decision_functions: "growth|marketing|sales|revenue|revops|crm|gtm|founder|ceo|cmo|cro"
+
+  # Timing rules, in days.
+  cooldown_days: 14          # no new outreach after a touch
+  conversation_days: 30      # a positive reply this recent means a conversation is going
+  decline_block_days: 180    # a "no" this recent keeps the account out
+  hold_days: 90              # layoffs or an acquisition this recent put the account on hold
+
+  # Engagement: each signal is worth its weight, halved every half_life_days.
+  half_life_days: 28
+  max_signal_age_days: 120
+  signal_weights: {funding: 40, new_gtm_leader: 40, tech_change: 30}
+  open_role_weight: 35
+  open_role_half_life_days: 30
+  max_open_role_age_days: 90
+  max_open_roles_counted: 2
+
+  hot_threshold: 20
+  weekly_capacity: 15
+
+flags:
+  send_anonymous_usage_stats: false

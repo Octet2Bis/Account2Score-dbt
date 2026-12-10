@@ -1,0 +1,14 @@
+version: 2
+seeds:
+  - name: ref_countries
+    description: Country codes and names; in_europe drives the country gate.
+  - name: raw_accounts
+    description: Companies as exported by several tools, duplicates included.
+  - name: raw_contacts
+    description: People at those companies, with the state of their email address.
+  - name: raw_signals
+    description: Dated events at a company (funding, new GTM leader, tool change, layoffs, acquisition).
+  - name: raw_job_posts
+    description: Job posts, open or closed.
+  - name: raw_touches
+    description: Outreach already done and its outcome, logged by email address.

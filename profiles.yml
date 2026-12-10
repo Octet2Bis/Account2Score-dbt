@@ -1,0 +1,8 @@
+# Local DuckDB file; nothing leaves the machine.
+account_scoring:
+  target: local
+  outputs:
+    local:
+      type: duckdb
+      path: target/scoring.duckdb
+      threads: 4
