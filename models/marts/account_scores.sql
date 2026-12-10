@@ -88,7 +88,10 @@ select
         when first_pass = 'eligible' and weekly_rank <= {{ var("weekly_capacity") }}
             then concat_ws('; ',
                 signal_reasons,
-                case when open_target_roles > 0 then open_target_roles || ' open role(s)' end)
+                case
+                    when open_target_roles = 1 then '1 open role'
+                    when open_target_roles > 1 then open_target_roles || ' open roles'
+                end)
         when first_pass = 'eligible' then 'over weekly capacity'
         else first_reason
     end as reason,

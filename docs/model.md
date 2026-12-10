@@ -2,12 +2,61 @@
 
 dbt on DuckDB. Every rule reads its threshold from `vars` in `dbt_project.yml`; nothing is hard-coded in the SQL.
 
-```
-seeds (raw exports)
-  └─ staging       clean keys, one row per company, dates turned into ages
-      └─ intermediate   fit gate · engagement · contacts · touches
-          └─ marts      account_scores → weekly_list, crm_export
-                        baseline_list (comparison point)
+```mermaid
+flowchart LR
+    subgraph seeds
+        RA[raw_accounts]
+        RC[raw_contacts]
+        RS[raw_signals]
+        RJ[raw_job_posts]
+        RT[raw_touches]
+        CO[ref_countries + aliases]
+    end
+    subgraph staging
+        SL[stg_country_lookup]
+        SA[stg_accounts]
+        SC[stg_contacts]
+        SS[stg_signals]
+        SJ[stg_job_posts]
+        ST[stg_touches]
+    end
+    subgraph intermediate
+        IF[int_account_fit]
+        IS[int_account_signals]
+        IC[int_account_contacts]
+        IT[int_account_touches]
+    end
+    subgraph marts
+        AS[account_scores]
+        WL[weekly_list]
+        CE[crm_export]
+        BL[baseline_list]
+    end
+    RA --> SA
+    CO --> SL
+    SL --> SA
+    SL --> SJ
+    RC --> SC
+    RS --> SS
+    RJ --> SJ
+    RT --> ST
+    SC --> ST
+    SA --> IF
+    SJ --> IF
+    SS --> IS
+    SJ --> IS
+    SC --> IC
+    ST --> IC
+    ST --> IT
+    IF --> AS
+    IS --> AS
+    IC --> AS
+    IT --> AS
+    AS --> WL
+    AS --> CE
+    SA --> BL
+    SS --> BL
+    SJ --> BL
 ```
 
 ## Staging
