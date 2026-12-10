@@ -12,3 +12,5 @@ seeds:
     description: Job posts, open or closed.
   - name: raw_touches
     description: Outreach already done and its outcome, logged by email address.
+  - name: ref_country_aliases
+    description: Other ways the exports write a country (local names, UK, USA), mapped to a code.

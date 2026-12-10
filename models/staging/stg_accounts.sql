@@ -8,13 +8,12 @@ with raw as (
         c.code as country_code,
         coalesce(c.in_europe, false) as in_europe,
         a.employees,
-        nullif(lower(trim(a.industry)), '') as industry,
-        nullif(lower(trim(a.remote_policy)), 'unknown') as remote_policy,
+        {{ clean_industry('a.industry') }} as industry,
+        nullif(replace(lower(trim(a.remote_policy)), ' ', '_'), 'unknown') as remote_policy,
         lower(trim(a.lifecycle)) as lifecycle
     from {{ ref('raw_accounts') }} a
-    left join {{ ref('ref_countries') }} c
-        on upper(trim(a.country)) = c.code
-        or lower(trim(a.country)) = lower(c.name)
+    left join {{ ref('stg_country_lookup') }} c
+        on lower(trim(a.country)) = c.written
     where a.dataset = '{{ var("dataset") }}'
 ),
 

@@ -41,11 +41,25 @@ vars:
   max_employees: 1000
   target_industries: [saas, fintech, marketplace, ecommerce, healthtech, edtech]
   remote_policies: [full_remote, remote_first]
+  # Other ways tools write an industry.
+  industry_aliases:
+    software: saas
+    b2b software: saas
+    b2b saas: saas
+    software as a service: saas
+    logiciel: saas
+    e-commerce: ecommerce
+    health tech: healthtech
+    health-tech: healthtech
+    ed tech: edtech
+    ed-tech: edtech
+    fin tech: fintech
   # Functions whose open roles and contacts count (regular expression, lower case).
   target_functions: "growth|gtm|go-to-market|revops|revenue op|sales op|marketing op|marketing automation|crm|lifecycle|demand gen"
   # Seniority that makes a contact someone who can decide.
-  decision_titles: "head|lead|director|vp|vice president|chief|cmo|cro|founder|ceo|manager"
-  decision_functions: "growth|marketing|sales|revenue|revops|crm|gtm|founder|ceo|cmo|cro"
+  # English and French.
+  decision_titles: "head|lead|director|vp|vice president|chief|cmo|cro|founder|ceo|manager|directeur|directrice|responsable|fondateur|fondatrice|président|presidente"
+  decision_functions: "growth|marketing|sales|revenue|revops|crm|gtm|founder|ceo|cmo|cro|croissance|ventes|commercial|fondat|président"
 
   # Timing rules, in days.
   cooldown_days: 14          # no new outreach after a touch

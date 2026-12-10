@@ -25,3 +25,24 @@
 {% macro sql_list(values) -%}
     ({% for v in values %}'{{ v }}'{% if not loop.last %}, {% endif %}{% endfor %})
 {%- endmacro %}
+
+{# Industry as written by a tool, mapped to the names used in target_industries. #}
+{% macro clean_industry(col) -%}
+    {%- set aliases = var("industry_aliases") -%}
+    case lower(trim({{ col }}))
+        {% for written, name in aliases.items() %}
+        when '{{ written }}' then '{{ name }}'
+        {% endfor %}
+        else nullif(lower(trim({{ col }})), '')
+    end
+{%- endmacro %}
+
+{# Work mode of a job post: remote | hybrid | onsite | unknown. Extra words such as a region are ignored. #}
+{% macro clean_work_mode(col) -%}
+    case
+        when regexp_matches(lower({{ col }}), 'hybrid|hybride') then 'hybrid'
+        when regexp_matches(lower({{ col }}), 'remote|télétravail|teletravail|à distance') then 'remote'
+        when regexp_matches(lower({{ col }}), 'on-?site|office|sur site|présentiel') then 'onsite'
+        else 'unknown'
+    end
+{%- endmacro %}

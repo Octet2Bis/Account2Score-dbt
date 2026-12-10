@@ -81,3 +81,9 @@ What the differences show:
 - Wording: a title in French (`Directrice Marketing`), a work mode with a region (`Remote (EU)`) and the industry written `software` were not read.
 - Opt-out: a request to be removed logged only as a touch, with the address still marked ok, did not stop the account from reaching the list. This is the most serious difference: the list should never hold someone who asked to be left alone.
 - `bramleyops.example` was labelled `later`, but [labelling.md](labelling.md) puts a company with an unknown work mode and only an on-site role out of the target. The label looks wrong; it is left as it was frozen.
+
+### After the fixes (set 1 is now seen)
+
+The differences above were then fixed: a table of other ways to write a country, French titles, work modes with extra words, industry aliases, and opt-outs or bounces logged as touches now make the contact unreachable. A data test now checks that nobody who opted out is the person to write to.
+
+Run again on set 1 after the fixes: status right 39/40, accounts to contact that reach the list 14/14, accounts in the list that belong there 14/14, accounts to exclude that reach the list 0. The remaining difference is `bramleyops.example`, whose label is the one in question above. These figures no longer measure anything new: the fixes were written with set 1 in view. The next measure needs a new held-out set.

@@ -15,8 +15,9 @@ seeds (raw exports)
 | Model | What it does |
 |---|---|
 | `stg_accounts` | Domain as key (no scheme, no `www.`, no path, lower case). Rows of the same company are merged: for each field, the value of the most complete row. A customer or disqualified row wins over the others. |
-| `stg_contacts` | Email in lower case; `is_decision_maker` when the title has both a seniority word and a go-to-market function word. |
-| `stg_signals`, `stg_job_posts` | Age in days at the scoring date; for posts, open or closed and whether the title is a target function. Events dated after the scoring date are ignored. |
+| `stg_country_lookup` | Every way a country is written (code, English name, local or French name, `UK`), mapped to one code. |
+| `stg_contacts` | Email in lower case; `is_decision_maker` when the title has both a seniority word and a go-to-market function word, in English or French. |
+| `stg_signals`, `stg_job_posts` | Age in days at the scoring date; for posts, open or closed, whether the title is a target function, and the work mode read from the words used (`Remote (EU)` is remote). Industries written another way (`software`) are mapped through `industry_aliases`. Events dated after the scoring date are ignored. |
 | `stg_touches` | Linked to the company through the contact's email. |
 
 ## Intermediate
@@ -25,7 +26,7 @@ seeds (raw exports)
 |---|---|
 | `int_account_fit` | Country, size, industry, work mode, lifecycle. Returns `is_fit`, the blockers in words, and notes (size unknown, remote only through an open role). |
 | `int_account_signals` | Engagement score: each funding, new leader or tool change is worth its weight, halved every 28 days, ignored after 120 days. Open target roles add their own weight, halved every 30 days, at most two counted, ignored after 90 days. Layoffs and acquisitions are kept apart as holds. |
-| `int_account_contacts` | Reachable decision makers, whether every contact opted out, and the person to write to. |
+| `int_account_contacts` | Reachable decision makers (an opt-out or a bounce logged as a touch counts even if the contact record was not updated), whether every contact opted out, and the person to write to. |
 | `int_account_touches` | Days since the last touch, the last positive reply and the last decline. |
 
 ## Marts
@@ -46,4 +47,4 @@ seeds (raw exports)
 
 ## Data tests
 
-`models/schema.yml` checks keys, accepted values and links between models. `tests/` holds the rules the list must always respect: no more than the weekly capacity, nothing out of the target or inside the cool-down, every raw company scored once, ranks in score order.
+`models/schema.yml` checks keys, accepted values and links between models. `tests/` holds the rules the list must always respect: no more than the weekly capacity, nothing out of the target or inside the cool-down, nobody who opted out, every raw company scored once, ranks in score order.

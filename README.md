@@ -12,7 +12,7 @@ Only fictional data is used in this repository.
 | Models (dbt on DuckDB): staging, fit gate, engagement, timing rules, weekly list | done |
 | Data tests on keys, accepted values and the rules the list must respect | done |
 | CRM update holding only the companies that changed (HubSpot batch format, written to a file) | done; not sent to a CRM |
-| Offline evaluation on a held-out set, against a CRM view sorted by latest activity | to do |
+| Offline evaluation on a held-out set, against a CRM view sorted by latest activity | done: results and the differences found in [docs/evaluation.md](docs/evaluation.md) |
 
 ## Run
 
@@ -39,8 +39,9 @@ Every threshold (sizes, industries, half-lives, cool-down, weekly capacity) is a
 
 - `fixtures/world.py`: how a fictional account is described, and the scoring date
 - `fixtures/dev.py`: the main set of accounts, with a label and a note each
+- `fixtures/holdout.py`: the held-out set, kept apart for the evaluation
 - `fixtures/build.py`: writes the raw exports to `seeds/` and the labels to `fixtures/labels/`
-- `seeds/`: raw exports as dbt seeds, plus the country reference
+- `seeds/`: raw exports as dbt seeds, plus the country reference and the other ways countries are written
 - `models/staging/`, `models/intermediate/`, `models/marts/`: the SQL
 - `macros/helpers.sql`: domain cleaning, ages, decay
 - `tests/`: rules the weekly list must always respect
