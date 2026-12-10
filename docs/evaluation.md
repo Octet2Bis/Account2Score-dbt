@@ -86,4 +86,4 @@ What the differences show:
 
 The differences above were then fixed: a table of other ways to write a country, French titles, work modes with extra words, industry aliases, and opt-outs or bounces logged as touches now make the contact unreachable. A data test now checks that nobody who opted out is the person to write to.
 
-Run again on set 1 after the fixes: status right 39/40, accounts to contact that reach the list 14/14, accounts in the list that belong there 14/14, accounts to exclude that reach the list 0. The remaining difference is `bramleyops.example`, whose label is the one in question above. These figures no longer measure anything new: the fixes were written with set 1 in view. The next measure needs a new held-out set.
+Run again on set 1 after the fixes: status right 39/40, accounts to contact that reach the list 14/14, accounts in the list that belong there 14/14, accounts to exclude that reach the list 0. The remaining difference is `bramleyops.example`, whose label is the one in question above. These figures no longer measure anything new: the fixes were written with set 1 in view.
