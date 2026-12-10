@@ -42,3 +42,45 @@ d40-c1,dev,birchway.example,Tom Hughes,Head of Growth,tom.hughes@birchway.exampl
 d41-c1,dev,cobaltrail.example,Hugo Bernard,Head of Marketing,hugo.bernard@cobaltrail.example,opted_out
 d41-c2,dev,cobaltrail.example,Ines Moreau,Growth Lead,ines.moreau@cobaltrail.example,ok
 d42-c1,dev,dunmore.example,Alex Martin,Head of Growth,alex.martin@dunmore.example,ok
+h01-c1,holdout,aldermoor.example,Nadia Haddad,Head of Growth,nadia.haddad@aldermoor.example,ok
+h02-c1,holdout,bexleyledger.example,Alex Martin,Head of Growth,alex.martin@bexleyledger.example,ok
+h03-c1,holdout,callowaylearn.example,Oliver Grant,CMO,oliver.grant@callowaylearn.example,ok
+h04-c1,holdout,dovetailforms.example,Camille Exemple,Directrice Marketing,camille.exemple@dovetailforms.example,ok
+h05-c1,holdout,eastbrookcart.example,Alex Martin,Head of Growth,alex.martin@eastbrookcart.example,ok
+h06-c1,holdout,fallowsystems.example,Marta Gil,VP Sales,marta.gil@fallowsystems.example,ok
+h07-c1,holdout,gannetpay.example,Alex Martin,Head of Growth,alex.martin@gannetpay.example,ok
+h08-c1,holdout,hartwelldocs.example,Alex Martin,Head of Growth,alex.martin@hartwelldocs.example,ok
+h09-c1,holdout,islayhealth.example,Alex Martin,Head of Growth,alex.martin@islayhealth.example,ok
+h10-c1,holdout,jessopmarket.example,Alex Martin,Head of Growth,alex.martin@jessopmarket.example,ok
+h11-c1,holdout,keswickdata.example,Freja Holm,Head of Marketing,freja.holm@keswickdata.example,bounced
+h11-c2,holdout,keswickdata.example,Rasmus Berg,Head of Revenue Operations,rasmus.berg@keswickdata.example,ok
+h12-c1,holdout,linnetlabs.example,Alex Martin,Head of Growth,alex.martin@linnetlabs.example,ok
+h13-c1,holdout,malloryshop.example,Piotr Nowak,Head of E-commerce Growth,piotr.nowak@malloryshop.example,ok
+h14-c1,holdout,nettlecloud.example,Alex Martin,Head of Growth,alex.martin@nettlecloud.example,ok
+h15-c1,holdout,oakhurstpay.example,Alex Martin,Head of Growth,alex.martin@oakhurstpay.example,ok
+h16-c1,holdout,penroselearn.example,Luca Bianchi,Growth Hacker,luca.bianchi@penroselearn.example,ok
+h17-c1,holdout,quaysideapps.example,Alex Martin,Head of Growth,alex.martin@quaysideapps.example,ok
+h18-c1,holdout,redwing.example,Alex Martin,Head of Growth,alex.martin@redwing.example,ok
+h19-c1,holdout,saltmarsh.example,Alex Martin,Head of Growth,alex.martin@saltmarsh.example,ok
+h20-c1,holdout,thornbury.example,Alex Martin,Head of Growth,alex.martin@thornbury.example,ok
+h21-c1,holdout,underhill.example,Alex Martin,Head of Growth,alex.martin@underhill.example,ok
+h22-c1,holdout,vexley.example,Alex Martin,Head of Growth,alex.martin@vexley.example,ok
+h23-c1,holdout,wexford.example,Alex Martin,Head of Growth,alex.martin@wexford.example,ok
+h24-c1,holdout,yewdale.example,Julie Petit,Head of Sales,julie.petit@yewdale.example,ok
+h25-c1,holdout,zennor.example,Alex Martin,Head of Growth,alex.martin@zennor.example,ok
+h26-c1,holdout,ashbycommerce.example,Alex Martin,Head of Growth,alex.martin@ashbycommerce.example,ok
+h27-c1,holdout,bramleyops.example,Alex Martin,Head of Growth,alex.martin@bramleyops.example,ok
+h28-c1,holdout,carrowbank.example,Alex Martin,Head of Growth,alex.martin@carrowbank.example,ok
+h29-c1,holdout,delby.example,Alex Martin,Head of Growth,alex.martin@delby.example,ok
+h30-c1,holdout,ellery.example,Alex Martin,Head of Growth,alex.martin@ellery.example,ok
+h31-c1,holdout,fenmore.example,Alex Martin,Head of Growth,alex.martin@fenmore.example,ok
+h32-c1,holdout,glenrock.example,Alex Martin,Head of Growth,alex.martin@glenrock.example,ok
+h33-c1,holdout,hawthornlegal.example,Alex Martin,Head of Growth,alex.martin@hawthornlegal.example,ok
+h34-c1,holdout,inchcape.example,Alex Martin,Head of Growth,alex.martin@inchcape.example,ok
+h35-c1,holdout,jarrowprint.example,Alex Martin,Head of Growth,alex.martin@jarrowprint.example,ok
+h36-c1,holdout,kilburn.example,Alex Martin,Head of Growth,alex.martin@kilburn.example,ok
+h37-c1,holdout,lowther.example,Alex Martin,Head of Growth,alex.martin@lowther.example,ok
+h38-c1,holdout,merrowstudio.example,Alex Martin,Head of Growth,alex.martin@merrowstudio.example,ok
+h39-c1,holdout,norland.example,Signe Dahl,Head of Growth,signe.dahl@norland.example,opted_out
+h39-c2,holdout,norland.example,Anders Lund,CEO,anders.lund@norland.example,opted_out
+h40-c1,holdout,orwellfleet.example,Alex Martin,Head of Growth,alex.martin@orwellfleet.example,ok

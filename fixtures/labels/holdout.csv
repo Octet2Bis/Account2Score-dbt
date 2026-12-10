@@ -1,0 +1,41 @@
+domain,label,note
+aldermoor.example,contact,"Funding, new head of growth and an open growth role, all recent: the strongest of the week."
+bexleyledger.example,contact,German company with the country written in German; funding 8 days ago.
+callowaylearn.example,contact,British company written UK; new CMO 10 days ago.
+dovetailforms.example,contact,The decision maker's title is in French; funding 12 days ago.
+eastbrookcart.example,contact,"Hybrid, but an open RevOps role written 'Remote (EU)' posted 7 days ago."
+fallowsystems.example,contact,Industry written 'software' (B2B software); new VP Sales 9 days ago.
+gannetpay.example,contact,Funding 26 days ago: inside the four weeks.
+hartwelldocs.example,contact,Contacted exactly 14 days ago with no answer; open Responsable Growth role.
+islayhealth.example,contact,Positive reply 45 days ago that went quiet; funding 5 days ago.
+jessopmarket.example,contact,"Layoffs 100 days ago (past the three months), funding 10 days ago."
+keswickdata.example,contact,"First contact bounced, a second decision maker reachable; tool change 6 days ago."
+linnetlabs.example,contact,Swiss company; open lifecycle marketing role posted 18 days ago.
+malloryshop.example,contact,Size unknown; new Head of E-commerce Growth 4 days ago.
+nettlecloud.example,contact,Industry and work mode in mixed case; demand gen role 11 days ago.
+oakhurstpay.example,later,"Funding 33 days ago: just past the four weeks, nothing else."
+penroselearn.example,later,Only contact is a growth hacker with no lead role.
+quaysideapps.example,later,"Open role is Customer Success, not a target function."
+redwing.example,later,Acquired 60 days ago.
+saltmarsh.example,later,Contacted 4 days ago from a shared address that is not a known contact.
+thornbury.example,later,Positive reply 20 days ago: conversation going.
+underhill.example,later,Funding announced with a date after the scoring date (data error); nothing else.
+vexley.example,later,Funding 15 days ago but layoffs 40 days ago.
+wexford.example,later,"Growth role posted 75 days ago, still open: older than two months."
+yewdale.example,later,"In the target, nothing new."
+zennor.example,later,Tool change 40 days ago only.
+ashbycommerce.example,later,"Contacted on LinkedIn 9 days ago, funding 4 days ago."
+bramleyops.example,later,Work mode unknown and its only open role is on site.
+carrowbank.example,exclude,"1,001 employees: just over the limit."
+delby.example,exclude,"The only contact asked to be removed; logged as a touch, address still marked ok."
+ellery.example,exclude,One of its exports says customer.
+fenmore.example,exclude,Declined 150 days ago.
+glenrock.example,exclude,Hybrid; its remote growth role is in the United States.
+hawthornlegal.example,exclude,"Law firm, out of the target industries."
+inchcape.example,exclude,Based in Singapore.
+jarrowprint.example,exclude,"Manufacturing, office-based."
+kilburn.example,exclude,Nine employees.
+lowther.example,exclude,Disqualified earlier.
+merrowstudio.example,exclude,Agency.
+norland.example,exclude,"Two contacts, both opted out."
+orwellfleet.example,exclude,"Logistics, out of the target industries, despite an open RevOps role."

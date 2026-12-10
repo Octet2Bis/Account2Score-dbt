@@ -27,3 +27,35 @@ d39-s1,dev,astergrid.example,funding,2026-12-26,Series A
 d40-s1,dev,birchway.example,new_gtm_leader,2027-01-05,Head of Growth
 d41-s1,dev,cobaltrail.example,tech_change,2027-01-02,Adopted a workflow automation tool
 d42-s1,dev,dunmore.example,tech_change,2026-11-02,Moved CRM
+h01-s1,holdout,aldermoor.example,funding,2027-01-05,Series B
+h01-s2,holdout,www.aldermoor.example,new_gtm_leader,2026-12-22,Head of Growth
+h02-s1,holdout,bexleyledger.example,funding,2027-01-03,Series A
+h03-s1,holdout,callowaylearn.example,new_gtm_leader,2027-01-01,CMO
+h04-s1,holdout,dovetailforms.example,funding,2026-12-30,Seed
+h06-s1,holdout,fallowsystems.example,new_gtm_leader,2027-01-02,VP Sales
+h07-s1,holdout,gannetpay.example,funding,2026-12-16,Series A
+h09-s1,holdout,islayhealth.example,funding,2027-01-06,Series B
+h10-s1,holdout,jessopmarket.example,layoffs,2026-10-03,10% of staff
+h10-s2,holdout,www.jessopmarket.example,funding,2027-01-01,Bridge round
+h11-s1,holdout,keswickdata.example,tech_change,2027-01-05,Moved marketing automation tool
+h13-s1,holdout,malloryshop.example,new_gtm_leader,2027-01-07,Head of E-commerce Growth
+h15-s1,holdout,oakhurstpay.example,funding,2026-12-09,Series A
+h16-s1,holdout,penroselearn.example,funding,2027-01-04,Seed
+h18-s1,holdout,redwing.example,acquisition,2026-11-12,Acquired
+h18-s2,holdout,www.redwing.example,new_gtm_leader,2026-12-27,CMO
+h19-s1,holdout,saltmarsh.example,funding,2027-01-02,Series A
+h20-s1,holdout,thornbury.example,new_gtm_leader,2026-12-30,Head of Growth
+h21-s1,holdout,underhill.example,funding,2027-01-16,Series B
+h22-s1,holdout,vexley.example,layoffs,2026-12-02,20% of staff
+h22-s2,holdout,www.vexley.example,funding,2026-12-27,Down round
+h25-s1,holdout,zennor.example,tech_change,2026-12-02,Moved CRM
+h26-s1,holdout,ashbycommerce.example,funding,2027-01-07,Series A
+h28-s1,holdout,carrowbank.example,new_gtm_leader,2027-01-06,CMO
+h29-s1,holdout,delby.example,funding,2027-01-05,Series A
+h30-s1,holdout,ellery.example,funding,2027-01-03,Series B
+h31-s1,holdout,fenmore.example,funding,2027-01-01,Series A
+h33-s1,holdout,hawthornlegal.example,new_gtm_leader,2027-01-04,Marketing Director
+h34-s1,holdout,inchcape.example,funding,2027-01-08,Series A
+h36-s1,holdout,kilburn.example,funding,2027-01-06,Pre-seed
+h37-s1,holdout,lowther.example,tech_change,2027-01-08,Moved CRM
+h39-s1,holdout,norland.example,funding,2027-01-02,Series A

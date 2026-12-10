@@ -43,3 +43,44 @@ d39,dev,Aster Grid,astergrid.example,FR,65,saas,full_remote,new
 d40,dev,Birchway,birchway.example,GB,90,edtech,remote_first,new
 d41,dev,Cobalt Rail,cobaltrail.example,FR,130,saas,remote_first,new
 d42,dev,Dunmore,dunmore.example,IE,50,saas,full_remote,new
+h01,holdout,Aldermoor,aldermoor.example,FR,160,saas,full_remote,new
+h02,holdout,Bexley Ledger,bexleyledger.example,Deutschland,70,fintech,full_remote,new
+h03,holdout,Calloway Learn,callowaylearn.example,UK,55,edtech,remote_first,new
+h04,holdout,Dovetail Forms,dovetailforms.example,FR,45,saas,full_remote,new
+h05,holdout,Eastbrook Cart,eastbrookcart.example,NL,110,ecommerce,hybrid,new
+h06,holdout,Fallow Systems,fallowsystems.example,ES,90,software,full_remote,new
+h07,holdout,Gannet Pay,gannetpay.example,IE,75,fintech,remote_first,new
+h08,holdout,Hartwell Docs,hartwelldocs.example,BE,40,saas,full_remote,new
+h09,holdout,Islay Health,islayhealth.example,SE,130,healthtech,remote_first,new
+h10,holdout,Jessop Market,jessopmarket.example,PT,85,marketplace,full_remote,new
+h11,holdout,Keswick Data,keswickdata.example,DK,65,saas,remote_first,new
+h12,holdout,Linnet Labs,linnetlabs.example,CH,25,saas,full_remote,new
+h13,holdout,Mallory Shop,malloryshop.example,PL,,ecommerce,full_remote,new
+h14,holdout,Nettle Cloud,nettlecloud.example,AT,50,SaaS,Full_Remote,new
+h15,holdout,Oakhurst Pay,oakhurstpay.example,FR,80,fintech,full_remote,new
+h16,holdout,Penrose Learn,penroselearn.example,IT,60,edtech,remote_first,new
+h17,holdout,Quayside Apps,quaysideapps.example,GB,140,saas,remote_first,new
+h18,holdout,Redwing Finance,redwing.example,NL,95,fintech,full_remote,new
+h19,holdout,Saltmarsh,saltmarsh.example,DE,120,saas,remote_first,new
+h20,holdout,Thornbury,thornbury.example,ES,70,saas,full_remote,new
+h21,holdout,Underhill Health,underhill.example,FI,150,healthtech,remote_first,new
+h22,holdout,Vexley,vexley.example,IE,35,saas,full_remote,new
+h23,holdout,Wexford Tickets,wexford.example,GB,200,marketplace,remote_first,new
+h24,holdout,Yewdale,yewdale.example,FR,55,saas,full_remote,new
+h25,holdout,Zennor Data,zennor.example,BE,85,saas,remote_first,new
+h26,holdout,Ashby Commerce,ashbycommerce.example,SE,75,ecommerce,full_remote,new
+h27,holdout,Bramley Ops,bramleyops.example,NO,30,saas,unknown,new
+h28,holdout,Carrow Bank,carrowbank.example,FR,1001,fintech,remote_first,new
+h29,holdout,Delby Software,delby.example,DE,60,saas,full_remote,new
+h30,holdout,Ellery,ellery.example,NL,90,saas,remote_first,new
+h30-dup1,holdout,ELLERY,www.ellery.example,Netherlands,90,,unknown,customer
+h31,holdout,Fenmore Analytics,fenmore.example,GB,50,saas,full_remote,new
+h32,holdout,Glenrock,glenrock.example,ES,140,saas,hybrid,new
+h33,holdout,Hawthorn Legal,hawthornlegal.example,FR,60,legal,full_remote,new
+h34,holdout,Inchcape Robotics,inchcape.example,SG,80,saas,full_remote,new
+h35,holdout,Jarrow Print,jarrowprint.example,GB,40,manufacturing,office,new
+h36,holdout,Kilburn,kilburn.example,IT,9,saas,full_remote,new
+h37,holdout,Lowther,lowther.example,PT,100,saas,remote_first,disqualified
+h38,holdout,Merrow Studio,merrowstudio.example,BE,30,agency,full_remote,new
+h39,holdout,Norland,norland.example,DK,70,saas,full_remote,new
+h40,holdout,Orwell Fleet,orwellfleet.example,FR,300,logistics,remote_first,new

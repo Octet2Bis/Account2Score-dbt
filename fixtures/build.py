@@ -58,12 +58,12 @@ def rows_for(dataset: str, cases: list[Account]) -> dict[str, list[dict]]:
             account_id=a.id, dataset=dataset, name=a.name, website=a.domain,
             country=a.country, employees="" if a.employees is None else a.employees,
             industry=a.industry, remote_policy=a.remote, lifecycle=a.lifecycle))
-        for n, (website, country, employees) in enumerate(a.duplicates, 1):
+        for n, (website, country, employees, *rest) in enumerate(a.duplicates, 1):
             out["raw_accounts"].append(dict(
                 account_id=f"{a.id}-dup{n}", dataset=dataset, name=a.name.upper(),
                 website=website, country=country,
                 employees="" if employees is None else employees,
-                industry="", remote_policy="unknown", lifecycle="new"))
+                industry="", remote_policy="unknown", lifecycle=rest[0] if rest else "new"))
         emails = []
         for n, c in enumerate(a.contacts, 1):
             email = email_for(c, a.domain)
@@ -83,7 +83,8 @@ def rows_for(dataset: str, cases: list[Account]) -> dict[str, list[dict]]:
                 closed_on="" if closed is None else day(closed)))
         for n, (ci, ago, channel, outcome) in enumerate(a.touches, 1):
             out["raw_touches"].append(dict(
-                touch_id=f"{a.id}-t{n}", dataset=dataset, email=emails[ci].upper(),
+                touch_id=f"{a.id}-t{n}", dataset=dataset,
+                email=(emails[ci] if isinstance(ci, int) else ci).upper(),
                 touched_on=day(ago), channel=channel, outcome=outcome))
     return out
 

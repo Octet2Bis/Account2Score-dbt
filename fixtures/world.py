@@ -46,11 +46,11 @@ class Account:
     signals: list[tuple[str, int, str]] = field(default_factory=list)
     # (title, work_mode, country, days_ago_posted, days_ago_closed or None)
     posts: list[tuple[str, str, str, int, int | None]] = field(default_factory=list)
-    # (contact_index, days_ago, channel, outcome)
-    touches: list[tuple[int, int, str, str]] = field(default_factory=list)
+    # (contact_index or a raw email address, days_ago, channel, outcome)
+    touches: list[tuple[int | str, int, str, str]] = field(default_factory=list)
     # extra raw rows for the same company, as another tool would export them:
-    # (domain as written, country as written, employees or None)
-    duplicates: list[tuple[str, str, int | None]] = field(default_factory=list)
+    # (domain as written, country as written, employees or None[, lifecycle])
+    duplicates: list[tuple] = field(default_factory=list)
 
     def __post_init__(self) -> None:
         if self.label not in LABELS:
