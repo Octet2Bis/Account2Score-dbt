@@ -42,15 +42,15 @@ decided as (
             when not is_fit then fit_blockers
             when all_opted_out then 'every contact opted out'
             when days_since_decline <= {{ var("decline_block_days") }}
-                then 'declined ' || days_since_decline || ' days ago'
+                then 'declined ' || {{ ago('days_since_decline') }}
             when days_since_layoffs <= {{ var("hold_days") }}
-                then 'on hold: layoffs ' || days_since_layoffs || ' days ago'
+                then 'on hold: layoffs ' || {{ ago('days_since_layoffs') }}
             when days_since_acquisition <= {{ var("hold_days") }}
-                then 'on hold: acquired ' || days_since_acquisition || ' days ago'
+                then 'on hold: acquired ' || {{ ago('days_since_acquisition') }}
             when days_since_positive_reply <= {{ var("conversation_days") }}
-                then 'conversation going (reply ' || days_since_positive_reply || ' days ago)'
+                then 'conversation going (reply ' || {{ ago('days_since_positive_reply') }} || ')'
             when days_since_last_touch < {{ var("cooldown_days") }}
-                then 'contacted ' || days_since_last_touch || ' days ago'
+                then 'contacted ' || {{ ago('days_since_last_touch') }}
             when reachable_decision_makers = 0 then 'no reachable decision maker'
             when engagement_score < {{ var("hot_threshold") }} then 'no recent reason'
         end as first_reason

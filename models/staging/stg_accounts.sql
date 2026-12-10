@@ -23,19 +23,21 @@ scored as (
         (industry is not null)::int
             + (employees is not null)::int
             + (remote_policy is not null)::int
-            + (country_code is not null)::int as completeness
+            + (country_code is not null)::int as completeness,
+        -- ties on completeness go to the first account id, so the merge gives the same row every run
+        row_number() over (partition by domain order by account_id) as id_order
     from raw
 )
 
 select
     domain,
-    arg_max(account_id, completeness) as account_id,
-    arg_max(name, completeness) filter (where name is not null) as name,
-    arg_max(country_code, completeness) filter (where country_code is not null) as country_code,
+    arg_max(account_id, (completeness, -id_order)) as account_id,
+    arg_max(name, (completeness, -id_order)) filter (where name is not null) as name,
+    arg_max(country_code, (completeness, -id_order)) filter (where country_code is not null) as country_code,
     bool_or(in_europe) as in_europe,
-    arg_max(employees, completeness) filter (where employees is not null) as employees,
-    arg_max(industry, completeness) filter (where industry is not null) as industry,
-    arg_max(remote_policy, completeness) filter (where remote_policy is not null) as remote_policy,
+    arg_max(employees, (completeness, -id_order)) filter (where employees is not null) as employees,
+    arg_max(industry, (completeness, -id_order)) filter (where industry is not null) as industry,
+    arg_max(remote_policy, (completeness, -id_order)) filter (where remote_policy is not null) as remote_policy,
     -- the strongest lifecycle wins: a customer stays a customer whatever the other rows say
     case
         when bool_or(lifecycle = 'customer') then 'customer'

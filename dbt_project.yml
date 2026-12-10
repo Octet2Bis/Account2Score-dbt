@@ -56,10 +56,10 @@ vars:
     fin tech: fintech
   # Functions whose open roles and contacts count (regular expression, lower case).
   target_functions: "growth|gtm|go-to-market|revops|revenue op|sales op|marketing op|marketing automation|crm|lifecycle|demand gen"
-  # Seniority that makes a contact someone who can decide.
-  # English and French.
-  decision_titles: "head|lead|director|vp|vice president|chief|cmo|cro|founder|ceo|manager|directeur|directrice|responsable|fondateur|fondatrice|président|presidente"
-  decision_functions: "growth|marketing|sales|revenue|revops|crm|gtm|founder|ceo|cmo|cro|croissance|ventes|commercial|fondat|président"
+  # Seniority that makes a contact someone who can decide, as whole words
+  # ("cro" is not "micro"). English and French.
+  decision_titles: "\\b(head|lead|leader|director|vp|vice president|chief|cmo|cro|founder|ceo|manager|directeur|directrice|responsable|fondateur|fondatrice|président|présidente|presidente)\\b"
+  decision_functions: "\\b(growth|marketing|sales|revenue|revops|crm|gtm|founder|ceo|cmo|cro|croissance|ventes|commercial|commerciale|fondateur|fondatrice|président|présidente|presidente)\\b"
 
   # Timing rules, in days.
   cooldown_days: 14          # no new outreach after a touch

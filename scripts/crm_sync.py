@@ -4,10 +4,13 @@
     python scripts/crm_sync.py --commit   # same, then record the batch as sent in out/crm_state.json
 
 The batch follows the shape of HubSpot's batch upsert for companies
-(POST /crm/v3/objects/companies/batch/upsert, idProperty=domain), split
-into chunks of 100 inputs. This script writes the file only; it holds
-no key and calls no API. The custom properties it uses
-(account_status, account_score, ...) have to exist in the CRM first.
+(POST /crm/v3/objects/companies/batch/upsert), split into chunks of 100
+inputs. Upsert needs a property with unique values to match on, and
+HubSpot's own `domain` property does not enforce that, so each company is
+keyed by `account_key`, a custom property set to unique values that holds
+the clean domain. This script writes the file only; it holds no key and
+calls no API. The custom properties it uses (account_key, account_status,
+account_score, ...) have to exist in the CRM first.
 
 A company whose values did not change since the last committed batch is
 left out, so a weekly run touches only the accounts that moved.
@@ -28,6 +31,7 @@ OUT = ROOT / "out"
 STATE = OUT / "crm_state.json"
 BATCH = OUT / "crm_batch.json"
 CHUNK = 100
+ID_PROPERTY = "account_key"
 PROPS = ["name", "account_status", "account_score", "account_weekly_rank",
          "account_reason", "account_scored_on"]
 
@@ -53,7 +57,8 @@ def changed(rows: dict[str, dict[str, str]], state: dict[str, dict[str, str]]) -
 
 
 def batch_for(rows: dict[str, dict[str, str]]) -> list[dict]:
-    inputs = [{"idProperty": "domain", "id": d, "properties": {"domain": d, **p}}
+    inputs = [{"idProperty": ID_PROPERTY, "id": d,
+               "properties": {ID_PROPERTY: d, "domain": d, **p}}
               for d, p in sorted(rows.items())]
     return [{"inputs": inputs[i:i + CHUNK]} for i in range(0, len(inputs), CHUNK)]
 
