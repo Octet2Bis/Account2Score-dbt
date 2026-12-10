@@ -21,7 +21,7 @@ models:
   - name: stg_touches
     columns:
       - name: domain
-        description: Every touch must belong to a known contact.
+        description: Every touch is linked to a company, through the contact or the address domain.
         data_tests: [not_null]
       - name: outcome
         data_tests:
